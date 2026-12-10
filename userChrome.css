@@ -3,6 +3,9 @@
   --toolbarbutton-active-background: hsl(from AccentColor h s calc(l - 20));
   --focus-outline-color: AccentColor;
   --toolbar-background-color: transparent; /* FF 157 */
+  --border-radius-large: 4px !important;
+  --border-radius-xlarge: 8px !important;
+  --toolbox-background-image: none !important;
 }
 
 .titlebar-close:hover {
@@ -313,6 +316,7 @@ menupopup {
   --panel-background-color: transparent !important;
   --panel-border-color: transparent !important;
   --panel-shadow-margin: 0px !important;
+  --panel-box-shadow-margin: none !important;
 }
 
 panel:not(.autoscroller) {
@@ -415,4 +419,31 @@ panel:not(.autoscroller) {
 /* FF 150 */
 body {
   background-color: transparent !important;
+}
+
+/* FF 161 */
+.tab-background {
+  @media -moz-pref("browser.nova.enabled") {
+    @media not ((prefers-contrast) or (-moz-native-theme)) {
+      :root[theme-in-app] &:is([selected]:not([multiselected])) {
+        background: AccentColor !important;
+      }
+    }
+  }
+}
+
+.tools-and-extensions[orientation="horizontal"] {
+  gap: 0px !important;
+}
+
+.bookmark-item:hover{
+  background-color: AccentColor !important;
+}
+
+.button-background:hover {
+  background-color: AccentColor !important;
+}
+
+.panel-subview-body {
+  padding: 0px !important;
 }
