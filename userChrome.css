@@ -10,6 +10,7 @@
   --chrome-box-shadow: none !important;
   --urlbarview-margin-block: -10px !important;
   --button-background-color-menu-hover: var(--toolbarbutton-background-color-hover); /* hamburger menu */
+  --content-area-start-radius: 0px !important;
 }
 
 .titlebar-close:hover {
@@ -198,8 +199,8 @@ body {
 
 .urlbarView-background {
   box-shadow: none !important;
-  backdrop-filter: blur(8px) !important;
-  background-color: oklab(from AccentColor l a b / 30%) !important;
+  backdrop-filter: blur(10px) !important;
+  background-color: oklab(from AccentColor 0.3 a b / 70%) !important;
   inset-inline: calc(0.5 * var(--urlbarview-joint-background-outset-inline)) !important;
 }
 
@@ -211,4 +212,9 @@ body {
   .urlbar[popover-open][focused] > & {
     outline: var(--urlbar-input-container-outline-open);
   }
+}
+
+.searchmode-switcher-panel {
+  background-color: var(--toolbarbutton-active-background) !important;
+  border-radius: 8px !important;
 }
