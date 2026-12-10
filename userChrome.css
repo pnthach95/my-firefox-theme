@@ -9,7 +9,7 @@
   --toolbox-background-image: none !important;
   --chrome-box-shadow: none !important;
   --urlbarview-margin-block: -10px !important;
-  --button-background-color-menu-hover: AccentColor;
+  --button-background-color-menu-hover: var(--toolbarbutton-background-color-hover); /* hamburger menu */
 }
 
 .titlebar-close:hover {
@@ -190,14 +190,6 @@ body {
 
 .tools-and-extensions[orientation="horizontal"] {
   gap: 0px !important;
-}
-
-.bookmark-item:hover{
-  background-color: AccentColor !important;
-}
-
-.button-background:hover {
-  background-color: AccentColor !important;
 }
 
 .panel-subview-body {
