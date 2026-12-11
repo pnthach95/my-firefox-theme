@@ -218,3 +218,12 @@ body {
   background-color: var(--toolbarbutton-active-background) !important;
   border-radius: 8px !important;
 }
+
+#sidebar-box {
+  background: 0 !important;
+  border: none !important;
+}
+
+#sidebar {
+  background: 0 !important;
+}
